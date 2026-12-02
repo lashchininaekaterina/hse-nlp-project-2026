@@ -1,0 +1,29 @@
+{
+  "training_data": "/content/hse-nlp-project-2026/data/processed/train_filtered.csv",
+  "development_data": "/content/hse-nlp-project-2026/data/processed/dev.csv",
+  "test_data": "/content/hse-nlp-project-2026/data/processed/test.csv",
+  "distilbert_model": "distilbert/distilbert-base-uncased",
+  "seeds": [
+    13,
+    42,
+    2026
+  ],
+  "strategies": [
+    "hard",
+    "soft"
+  ],
+  "epochs": 3,
+  "batch_size": 16,
+  "eval_batch_size": 32,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "max_grad_norm": 1.0,
+  "max_length": 128,
+  "selection_metric": "dev_soft_ce",
+  "run_id": "filtered_reproducible_run_001",
+  "repository_commit": "c74b8463d06ac9b9f15c169a7f4a751ca9fa26c4",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "gpu_name": "Tesla T4"
+}
