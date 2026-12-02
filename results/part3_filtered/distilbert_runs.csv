@@ -1,7 +1,0 @@
-model,variant,seed,strategy,n_train,best_epoch,best_dev_soft_ce,run_dir,status
-DistilBERT,filtered,13,hard,4708,1,0.6434624951512862,/content/drive/MyDrive/NLP_PROJECT/results/part3_filtered/filtered_reproducible_run_001/distilbert/filtered_seed13_hard,trained
-DistilBERT,filtered,13,soft,4708,1,0.5439983844520112,/content/drive/MyDrive/NLP_PROJECT/results/part3_filtered/filtered_reproducible_run_001/distilbert/filtered_seed13_soft,trained
-DistilBERT,filtered,42,hard,4708,1,0.670039439984292,/content/drive/MyDrive/NLP_PROJECT/results/part3_filtered/filtered_reproducible_run_001/distilbert/filtered_seed42_hard,trained
-DistilBERT,filtered,42,soft,4708,2,0.5555240421632659,/content/drive/MyDrive/NLP_PROJECT/results/part3_filtered/filtered_reproducible_run_001/distilbert/filtered_seed42_soft,trained
-DistilBERT,filtered,2026,hard,4708,1,0.6883835722230511,/content/drive/MyDrive/NLP_PROJECT/results/part3_filtered/filtered_reproducible_run_001/distilbert/filtered_seed2026_hard,trained
-DistilBERT,filtered,2026,soft,4708,1,0.559460436345457,/content/drive/MyDrive/NLP_PROJECT/results/part3_filtered/filtered_reproducible_run_001/distilbert/filtered_seed2026_soft,trained
