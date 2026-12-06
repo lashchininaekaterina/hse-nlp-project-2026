@@ -1,0 +1,7 @@
+model,variant,seed,strategy,n_train,best_epoch,macro_f1,soft_ce
+DistilBERT,random_downsampled,13,hard,4708,1,0.7616881332283348,0.5509030742976468
+DistilBERT,random_downsampled,13,soft,4708,2,0.7859832666817328,0.5164524588651446
+DistilBERT,random_downsampled,42,hard,4708,1,0.7511725643869497,0.5656999821737099
+DistilBERT,random_downsampled,42,soft,4708,2,0.7831874087049215,0.5141678709151499
+DistilBERT,random_downsampled,2026,hard,4708,1,0.763638364012995,0.5519181762044637
+DistilBERT,random_downsampled,2026,soft,4708,2,0.7779840340235655,0.5192311588621865

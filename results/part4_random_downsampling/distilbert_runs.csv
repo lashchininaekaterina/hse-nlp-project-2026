@@ -1,0 +1,7 @@
+model,variant,seed,strategy,n_train,best_epoch,best_dev_soft_ce,run_dir,status
+DistilBERT,random_downsampled,13,hard,4708,1,0.5671613004819586,/content/drive/MyDrive/NLP_PROJECT/results/part3_random_downsampling/random_downsampled_run_001/distilbert/random_downsampled_seed13_hard,trained
+DistilBERT,random_downsampled,13,soft,4708,2,0.5170264994085177,/content/drive/MyDrive/NLP_PROJECT/results/part3_random_downsampling/random_downsampled_run_001/distilbert/random_downsampled_seed13_soft,trained
+DistilBERT,random_downsampled,42,hard,4708,1,0.5769788445371159,/content/drive/MyDrive/NLP_PROJECT/results/part3_random_downsampling/random_downsampled_run_001/distilbert/random_downsampled_seed42_hard,trained
+DistilBERT,random_downsampled,42,soft,4708,2,0.5157302190104648,/content/drive/MyDrive/NLP_PROJECT/results/part3_random_downsampling/random_downsampled_run_001/distilbert/random_downsampled_seed42_soft,trained
+DistilBERT,random_downsampled,2026,hard,4708,1,0.5404728289249758,/content/drive/MyDrive/NLP_PROJECT/results/part3_random_downsampling/random_downsampled_run_001/distilbert/random_downsampled_seed2026_hard,trained
+DistilBERT,random_downsampled,2026,soft,4708,2,0.5148682050372635,/content/drive/MyDrive/NLP_PROJECT/results/part3_random_downsampling/random_downsampled_run_001/distilbert/random_downsampled_seed2026_soft,trained

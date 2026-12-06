@@ -1,0 +1,32 @@
+{
+  "training_data": "/content/drive/MyDrive/NLP_PROJECT/results/part3_random_downsampling/random_downsampled_run_001/dataset/train_random_4708.csv",
+  "development_data": "/content/hse-nlp-project-2026/data/processed/dev.csv",
+  "test_data": "/content/hse-nlp-project-2026/data/processed/test.csv",
+  "distilbert_model": "distilbert/distilbert-base-uncased",
+  "seeds": [
+    13,
+    42,
+    2026
+  ],
+  "strategies": [
+    "hard",
+    "soft"
+  ],
+  "epochs": 3,
+  "batch_size": 16,
+  "eval_batch_size": 32,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "max_grad_norm": 1.0,
+  "max_length": 128,
+  "selection_metric": "dev_soft_ce",
+  "run_id": "random_downsampled_run_001",
+  "sampling_seed": 31415,
+  "sampling_method": "stratified random sample by hard_label",
+  "target_sample_size": 4708,
+  "repository_commit": "f7a93e1d3fbe5f3d72f26f9f5873b4a9c6283d9f",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "gpu_name": "Tesla T4"
+}
