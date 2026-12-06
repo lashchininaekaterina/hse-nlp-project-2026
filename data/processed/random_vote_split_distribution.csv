@@ -1,0 +1,4 @@
+dataset,group,n,share
+Random Downsampled train,5:0,1989,0.42247238742565846
+Random Downsampled train,4:1,1372,0.29141886151231944
+Random Downsampled train,3:2,1347,0.2861087510620221
