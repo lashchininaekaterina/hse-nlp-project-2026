@@ -1,0 +1,25 @@
+# Core dependencies used by the four project notebooks
+# Python 3.11 is recommended.
+
+# Data processing and analysis
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.6.1
+
+# Model training and tokenization
+transformers==4.57.1
+torch
+tqdm==4.67.1
+emoji==0.6.0
+
+# Visualization
+matplotlib
+seaborn
+
+# Notes:
+# - Install a PyTorch build compatible with your CUDA version and GPU.
+#   In Google Colab, PyTorch is usually preinstalled in the runtime.
+# - The notebooks use `google.colab` for Google Drive integration.
+#   This module is provided by Google Colab and is not a standalone pip dependency.
+# - Standard-library modules such as json, pathlib, os, random, shutil,
+#   hashlib, tempfile, and importlib do not need to be installed separately.
