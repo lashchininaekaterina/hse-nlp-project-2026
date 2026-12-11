@@ -9,6 +9,8 @@ scikit-learn==1.6.1
 # Model training and tokenization
 transformers==4.57.1
 torch
+huggingface_hub
+packaging
 tqdm==4.67.1
 emoji==0.6.0
 
