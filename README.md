@@ -33,7 +33,7 @@ hse-nlp-project-2026/
 ├── notebooks/
 │   ├── 01_data_preparation_eda.ipynb
 │   ├── 02_hard_and_soft_training.ipynb
-│   ├── 03_filtered_experiments.ipynb
+│   ├── 03_filtered_training_experiments.ipynb
 │   └── 04_random_downsampling_control.ipynb
 │
 ├── data/
@@ -47,7 +47,7 @@ hse-nlp-project-2026/
 
 - The raw and processed dataset files are not included in the repository. They must be obtained or generated locally before running the experiments.
 
-- The `results/` folder contains supplementary outputs from the experiments, such as result files and plots. These files are provided for reference and are not required to reproduce the experiments. The main results can also be viewed in the saved outputs of the notebooks and are summarized in `report.pdf`.
+- The `results/` folder contains supplementary outputs from the experiments, such as result files and plots. The Part 3 and Part 4 notebooks use the saved full-dataset test scores in results/distilbert/test_scores.csv and results/bertweet/test_scores.csv for comparison. The main results can also be viewed in the saved outputs of the notebooks and are summarized in `report.pdf`.
 
 ## 3. Environment Setup
 
@@ -66,10 +66,10 @@ Open a Google Colab notebook and run:
 
 ### 3.2 Install dependencies
 
-The main dependencies used in the training notebooks are:
+Install the project dependencies in Google Colab:
 
 ```bash
-pip install transformers==4.57.1 numpy==2.2.6 pandas==2.2.3 scikit-learn==1.6.1 tqdm==4.67.1 emoji==0.6.0 matplotlib seaborn
+%pip install -r /content/hse-nlp-project-2026/requirements.txt
 ```
 
 PyTorch 2.6 or later is required for BERTweet. Google Colab provides a PyTorch installation with CUDA support when a compatible GPU runtime is selected.
@@ -87,7 +87,7 @@ For the full Part 3 and Part 4 experiments, CUDA must be available.
 
 ## 4. Dataset Preparation
 
-The project uses the MD-Agreement dataset from the LeWiDi 2023 shared task.
+The project uses the MD-Agreement dataset from the LeWiDi 2023 shared task. Download MD-Agreement_train.json, MD-Agreement_dev.json, and MD-Agreement_test.json from the official dataset directory https://github.com/Le-Wi-Di/le-wi-di.github.io/tree/86dcf31cbccf5e113bd0f5bc0190e36f9e59c980/LeWiDi_2-2023/MD-Agreement_dataset.
 
 Obtain the official dataset files and place them in:
 
@@ -119,7 +119,8 @@ data/processed/
 
 ## 5. Running the Experiments
 
-Run the four notebooks in the following order.
+These files are provided for reference and are not required to reproduce the experiments. 
+Run each notebook in a separate Google Colab runtime and repeat the environment setup above. For notebooks 03 and 04, use a fresh clone of the repository and restore the required CSV files before running the first cell. These notebooks modify the local BERTweet module, so they should not share the same modified repository copy.
 
 ### Part 1 – Data Preparation and EDA
 
@@ -183,7 +184,7 @@ Keep the resulting `test_scores.csv` files for the later comparison experiments.
 
 ### Part 3 – Ambiguity-based Filtering
 
-Notebook: `03_filtering_experiments.ipynb`
+Notebook: `03_filtered_training_experiments.ipynb`
 
 This notebook investigates the effect of removing highly ambiguous training examples.
 
@@ -223,7 +224,7 @@ It evaluates the filtered-data models and compares their results with the Full D
 
 ### Part 4 – Random Downsampling Control
 
-Notebook: `04_random_downsampling.ipynb`
+Notebook: `04_random_downsampling_control.ipynb`
 
 This notebook investigates whether the performance changes observed after filtering can be explained simply by reducing the training dataset size.
 
